@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sai Yaswanth Korrai | CS Student & ML Enthusiast</title>
+  <meta name="description" content="Portfolio of Sai Yaswanth Korrai – Computer Science student at GMR Institute of Technology specializing in Machine Learning, Python, and web development." />
+  <meta property="og:title" content="Sai Yaswanth Korrai | Portfolio" />
+  <meta property="og:description" content="CS student passionate about ML and Python." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- AOS Animations -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress-bar"></div>
+
+  <!-- Custom Cursor -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>SY<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero"          class="nav-link" id="nl-home">Home</a></li>
+        <li><a href="#about"         class="nav-link" id="nl-about">About</a></li>
+        <li><a href="#skills"        class="nav-link" id="nl-skills">Skills</a></li>
+        <li><a href="#projects"      class="nav-link" id="nl-projects">Projects</a></li>
+        <li><a href="#education"     class="nav-link" id="nl-education">Education</a></li>
+        <li><a href="#certifications"class="nav-link" id="nl-certs">Certifications</a></li>
+        <li><a href="#contact"       class="nav-link btn-nav" id="nl-contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-content">
+      <p class="hero-greeting" data-aos="fade-down" data-aos-duration="800">
+        <span class="wave">👋</span>&nbsp; Hello, World!
+      </p>
+      <h1 class="hero-name" data-aos="fade-up" data-aos-duration="900" data-aos-delay="100">
+        I'm <span class="gradient-text anim-gradient">Sai Yaswanth</span>
+      </h1>
+      <div class="hero-typed-row" data-aos="fade-up" data-aos-duration="900" data-aos-delay="200">
+        <span class="typed-prefix">I build&nbsp;</span>
+        <span id="typed-output" class="typed-output"></span>
+        <span class="typed-cursor">|</span>
+      </div>
+      <p class="hero-sub" data-aos="fade-up" data-aos-duration="900" data-aos-delay="300">
+        Computer Science student at GMR Institute of Technology, passionate about<br/>
+        <strong>Machine Learning</strong>, <strong>Python</strong>, and building intelligent systems.
+      </p>
+      <div class="hero-btns" data-aos="fade-up" data-aos-duration="900" data-aos-delay="400">
+        <a href="#projects" class="btn btn-primary" id="hero-cta-projects">
+          <i class="fas fa-rocket"></i> View My Work
+        </a>
+        <a href="#contact" class="btn btn-outline" id="hero-cta-contact">
+          <i class="fas fa-paper-plane"></i> Get In Touch
+        </a>
+      </div>
+      <div class="hero-socials" data-aos="fade-up" data-aos-duration="900" data-aos-delay="500">
+        <a href="mailto:saiyaswanthkorrai@gmail.com" class="social-link" id="hero-social-email" title="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+        <a href="https://github.com/saiyaswanth-18" target="_blank" rel="noopener" class="social-link" id="hero-social-github" title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/saiyaswanthkorrai/" target="_blank" rel="noopener" class="social-link" id="hero-social-linkedin" title="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://www.kaggle.com/saiyaswanthkorrai" target="_blank" rel="noopener" class="social-link" id="hero-social-kaggle" title="Kaggle">
+          <i class="fab fa-kaggle"></i>
+        </a>
+      </div>
+    </div>
+    <!-- <div class="hero-scroll-hint">
+      <span>Scroll Down</span>
+      <div class="mouse-icon"><div class="mouse-wheel"></div></div>
+    </div> -->
+  </section>
+
+  <!-- ═══════════ ABOUT ═══════════ -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <span class="tag">Get To Know Me</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="about-grid">
+        <!-- Visual Side -->
+        <div class="about-visual-col" data-aos="fade-right" data-aos-duration="900">
+          <div class="avatar-wrapper">
+            <div class="avatar-core">
+              <img
+                src="photo.jpg"
+                alt="Sai Yaswanth Korrai"
+                class="avatar-photo"
+                id="avatar-photo"
+                onerror="this.style.display='none'; document.getElementById('avatar-fallback').style.display='flex';"
+              />
+              <span class="avatar-initials" id="avatar-fallback">SY</span>
+            </div>
+          </div>
+
+          <div class="about-stats-row">
+            <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
+              <span class="stat-value">9.2</span>
+              <span class="stat-desc">CGPA</span>
+            </div>
+            <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
+              <span class="stat-value">3+</span>
+              <span class="stat-desc">Projects</span>
+            </div>
+            <div class="stat-card" data-aos="zoom-in" data-aos-delay="300">
+              <span class="stat-value">7</span>
+              <span class="stat-desc">Certifications</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Text Side -->
+        <div class="about-text-col" data-aos="fade-left" data-aos-duration="900">
+          <p class="about-para">
+            Hi! I'm <strong>Sai Yaswanth Korrai</strong>, a Computer Science student at GMR Institute of Technology. I love building things with <strong>AI and Machine Learning</strong>.
+          </p>
+          <p class="about-para">
+            I focus on building efficient, data-driven applications that solve real-life challenges. I love the process of taking a problem, exploring the data, and crafting a smart solution that just works.
+          </p>
+          <p class="about-para">
+            I'm always learning and looking for new challenges to grow my skills and build impactful projects.
+          </p>
+
+          <div class="about-details-grid">
+            <div class="about-detail" id="about-location">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Srikakulam, Andhra Pradesh</span>
+            </div>
+            <div class="about-detail" id="about-degree">
+              <i class="fas fa-graduation-cap"></i>
+              <span>B.Tech CSE · 2023–2027</span>
+            </div>
+            <div class="about-detail" id="about-email">
+              <i class="fas fa-envelope"></i>
+              <span>saiyaswanthkorrai@gmail.com</span>
+            </div>
+            <div class="about-detail" id="about-phone">
+              <i class="fas fa-phone"></i>
+              <span>+91 8179497545</span>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary" id="about-cta">
+            <i class="fas fa-paper-plane"></i> Let's Connect
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SKILLS ═══════════ -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <span class="tag">What I Know</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="0" id="skill-programming">
+          <div class="skill-card-glow"></div>
+          <div class="skill-icon-wrap purple"><i class="fas fa-code"></i></div>
+          <h3>Programming</h3>
+          <div class="skill-tags">
+            <span class="stag">Python</span>
+            <span class="stag">JavaScript</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="80" id="skill-aiml">
+          <div class="skill-card-glow"></div>
+          <div class="skill-icon-wrap blue"><i class="fas fa-brain"></i></div>
+          <h3>AI / Machine Learning</h3>
+          <div class="skill-tags">
+            <span class="stag">Scikit-learn</span>
+            <span class="stag">TensorFlow</span>
+            <span class="stag">Pandas</span>
+            <span class="stag">NumPy</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="160" id="skill-web">
+          <div class="skill-card-glow"></div>
+          <div class="skill-icon-wrap cyan"><i class="fas fa-globe"></i></div>
+          <h3>Web Development</h3>
+          <div class="skill-tags">
+            <span class="stag">HTML</span>
+            <span class="stag">CSS</span>
+            <span class="stag">Flask</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="240" id="skill-data">
+          <div class="skill-card-glow"></div>
+          <div class="skill-icon-wrap green"><i class="fas fa-database"></i></div>
+          <h3>Data & Automation</h3>
+          <div class="skill-tags">
+            <span class="stag">BeautifulSoup</span>
+            <span class="stag">Web Scraping</span>
+            <span class="stag">SQLite</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="320" id="skill-soft">
+          <div class="skill-card-glow"></div>
+          <div class="skill-icon-wrap orange"><i class="fas fa-users"></i></div>
+          <h3>Soft Skills</h3>
+          <div class="skill-tags">
+            <span class="stag">Problem Solving</span>
+            <span class="stag">Communication</span>
+            <span class="stag">Team Work</span>
+            <span class="stag">Adaptability</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ PROJECTS ═══════════ -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <span class="tag">What I've Built</span>
+        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card" data-aos="fade-up" data-aos-delay="0" id="project-movie">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <span class="project-emoji">🎬</span>
+            <span class="project-num">01</span>
+          </div>
+          <h3 class="project-name">Movie Recommendation System</h3>
+          <p class="project-desc">
+            A content-based movie recommender using <strong>TF-IDF vectorization</strong> and <strong>cosine similarity</strong>
+            to suggest films. Features a sleek Flask web interface for real-time recommendations.
+          </p>
+          <ul class="project-highlights">
+            <li><i class="fas fa-chevron-right"></i> TF-IDF & Cosine Similarity engine</li>
+            <li><i class="fas fa-chevron-right"></i> Interactive Flask web UI</li>
+            <li><i class="fas fa-chevron-right"></i> NLP & data preprocessing with Pandas</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/saiyaswanth-18/Movie-Recommendation-System" target="_blank" rel="noopener" class="proj-link github" id="proj1-github">
+              <i class="fab fa-github"></i> GitHub Repo
+            </a>
+            <a href="https://www.linkedin.com/posts/saiyaswanthkorrai_machinelearning-datascience-recommendationsystem-ugcPost-7411074655605678081-2PUA?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEcXocEBxjQcaAjSddRex3RwukmPuaq3kj8" target="_blank" rel="noopener" class="proj-link demo" id="proj1-demo">
+              <i class="fab fa-linkedin-in"></i> Demo Video
+            </a>
+          </div>
+          <div class="project-techs">
+            <span class="ptag">Python</span>
+            <span class="ptag">Flask</span>
+            <span class="ptag">Scikit-learn</span>
+            <span class="ptag">Pandas</span>
+            <span class="ptag">NLP</span>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card" data-aos="fade-up" data-aos-delay="150" id="project-diary">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <span class="project-emoji">📔</span>
+            <span class="project-num">02</span>
+          </div>
+          <h3 class="project-name">Digital Diary</h3>
+          <p class="project-desc">
+            Full-stack web application where users write daily entries, upload media, and search past memories.
+            Features <strong>secure authentication</strong> and session management with an SQLite backend.
+          </p>
+          <ul class="project-highlights">
+            <li><i class="fas fa-chevron-right"></i> Secure login & session management</li>
+            <li><i class="fas fa-chevron-right"></i> Media upload & memory search</li>
+            <li><i class="fas fa-chevron-right"></i> Clean dashboard with SQLite backend</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/saiyaswanth-18/Digital-Diary" target="_blank" rel="noopener" class="proj-link github" id="proj2-github">
+              <i class="fab fa-github"></i> GitHub Repo
+            </a>
+            <a href="https://www.linkedin.com/posts/saiyaswanthkorrai_webdevelopment-python-fullstack-ugcPost-7406392575831695360-P31J?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEcXocEBxjQcaAjSddRex3RwukmPuaq3kj8" target="_blank" rel="noopener" class="proj-link demo" id="proj2-demo">
+              <i class="fab fa-linkedin-in"></i> Demo Video
+            </a>
+          </div>
+          <div class="project-techs">
+            <span class="ptag">Flask</span>
+            <span class="ptag">SQLite</span>
+            <span class="ptag">Python</span>
+            <span class="ptag">HTML/CSS</span>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card" data-aos="fade-up" data-aos-delay="300" id="project-digit">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <span class="project-emoji">✍️</span>
+            <span class="project-num">03</span>
+          </div>
+          <h3 class="project-name">Handwritten Digit Recognition</h3>
+          <p class="project-desc">
+            A <strong>CNN-powered system</strong> that recognizes digits drawn on a digital canvas in real-time.
+            Includes a web-based drawing interface with instant prediction and confidence scores.
+          </p>
+          <ul class="project-highlights">
+            <li><i class="fas fa-chevron-right"></i> CNN model built with TensorFlow/Keras</li>
+            <li><i class="fas fa-chevron-right"></i> Interactive drawing canvas using JS</li>
+            <li><i class="fas fa-chevron-right"></i> Flask backend for model inference</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/saiyaswanth-18/Handwritten-Digit-Recognizer" target="_blank" rel="noopener" class="proj-link github" id="proj3-github">
+              <i class="fab fa-github"></i> GitHub Repo
+            </a>
+            <a href="https://www.linkedin.com/posts/saiyaswanthkorrai_deeplearning-cnn-ugcPost-7422666038212890624-sV6b?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEcXocEBxjQcaAjSddRex3RwukmPuaq3kj8" target="_blank" rel="noopener" class="proj-link demo" id="proj3-demo">
+              <i class="fab fa-linkedin-in"></i> Demo Video
+            </a>
+          </div>
+          <div class="project-techs">
+            <span class="ptag">Python</span>
+            <span class="ptag">TensorFlow</span>
+            <span class="ptag">Keras</span>
+            <span class="ptag">Flask</span>
+            <span class="ptag">JS</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ EDUCATION ═══════════ -->
+  <section id="education">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <span class="tag">Academic Journey</span>
+        <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item" data-aos="fade-right" data-aos-duration="900" id="edu-btech">
+          <div class="tl-dot"><div class="tl-dot-inner"></div></div>
+          <div class="tl-card">
+            <div class="tl-emoji">🎓</div>
+            <div class="tl-body">
+              <span class="tl-year">2023 – 2027</span>
+              <h3>B.Tech – Computer Science Engineering</h3>
+              <p class="tl-org">GMR Institute of Technology</p>
+              <div class="tl-badge">CGPA: 9.2 / 10 ⭐</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item right" data-aos="fade-left" data-aos-duration="900" id="edu-12">
+          <div class="tl-dot"><div class="tl-dot-inner"></div></div>
+          <div class="tl-card">
+            <div class="tl-emoji">📘</div>
+            <div class="tl-body">
+              <span class="tl-year">2021 – 2023</span>
+              <h3>Class XII (Intermediate)</h3>
+              <p class="tl-org">Sri Chaitanya Junior College</p>
+              <div class="tl-badge">Percentage: 98% 🔥</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-right" data-aos-duration="900" id="edu-10">
+          <div class="tl-dot"><div class="tl-dot-inner"></div></div>
+          <div class="tl-card">
+            <div class="tl-emoji">🏫</div>
+            <div class="tl-body">
+              <span class="tl-year">2020 – 2021</span>
+              <h3>Class X (SSC)</h3>
+              <p class="tl-org">Zilla Parishad High School, Kanchili</p>
+              <div class="tl-badge">Grade: 9.8 / 10 ✨</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CERTIFICATIONS ═══════════ -->
+  <section id="certifications">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <span class="tag">Achievements</span>
+        <h2 class="section-title">My <span class="gradient-text">Certifications</span></h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="certs-grid">
+        <div class="cert-card" data-aos="zoom-in" data-aos-delay="0" id="cert-coursera-genai">
+          <div class="cert-glow"></div>
+          <div class="cert-emoji">✨</div>
+          <h3>Introduction to Generative AI</h3>
+          <p class="cert-issuer">Coursera</p>
+          <span class="cert-year-badge">2024</span>
+          <a href="https://www.coursera.org/account/accomplishments/verify/0ZPOSNCG17Q3" target="_blank" rel="noopener" class="cert-view-btn" id="cert-genai-view">
+            <i class="fas fa-eye"></i> View Certificate
+          </a>
+        </div>
+        <div class="cert-card" data-aos="zoom-in" data-aos-delay="100" id="cert-coursera-python">
+          <div class="cert-glow"></div>
+          <div class="cert-emoji">🐍</div>
+          <h3>Python Programming Essentials</h3>
+          <p class="cert-issuer">Coursera</p>
+          <span class="cert-year-badge">2024</span>
+          <a href="https://www.coursera.org/account/accomplishments/verify/5H2EVQY91O1S" target="_blank" rel="noopener" class="cert-view-btn" id="cert-python-ess-view">
+            <i class="fas fa-eye"></i> View Certificate
+          </a>
+        </div>
+        <div class="cert-card" data-aos="zoom-in" data-aos-delay="0" id="cert-lt">
+          <div class="cert-glow"></div>
+          <div class="cert-emoji">🐍</div>
+          <h3>Python for Data Analytics</h3>
+          <p class="cert-issuer">
+            L&amp;T EduTech</p>
+          <span class="cert-year-badge">2025</span>
+          <a href="javascript:void(0)" class="cert-view-btn" data-cert="lnt-python" id="cert-lt-view">
+            <i class="fas fa-eye"></i> View Certificate
+          </a>
+        </div>
+        <div class="cert-card" data-aos="zoom-in" data-aos-delay="150" id="cert-kaggle">
+          <div class="cert-glow"></div>
+          <div class="cert-emoji">🤖</div>
+          <h3>Intro to Machine Learning</h3>
+          <p class="cert-issuer">Kaggle</p>
+          <span class="cert-year-badge">2025</span>
+          <a href="javascript:void(0)" class="cert-view-btn" data-cert="kaggle-ml" id="cert-kaggle-view">
+            <i class="fas fa-eye"></i> View Certificate
+          </a>
+        </div>
+        <div class="cert-card" data-aos="zoom-in" data-aos-delay="300" id="cert-nptel">
+          <div class="cert-glow"></div>
+          <div class="cert-emoji">🎓</div>
+          <h3>The Joy of Computing using Python</h3>
+          <p class="cert-issuer">NPTEL</p>
+          <span class="cert-year-badge">2025</span>
+          <a href="javascript:void(0)" class="cert-view-btn" data-cert="nptel-python" id="cert-nptel-view">
+            <i class="fas fa-eye"></i> View Certificate
+          </a>
+        </div>
+
+        <div class="cert-card" data-aos="zoom-in" data-aos-delay="450" id="cert-kaggle-pandas">
+          <div class="cert-glow"></div>
+          <div class="cert-emoji">🐼</div>
+          <h3>Pandas</h3>
+          <p class="cert-issuer">Kaggle</p>
+          <span class="cert-year-badge">2025</span>
+          <a href="javascript:void(0)" class="cert-view-btn" data-cert="kaggle-pandas" id="cert-pandas-view">
+            <i class="fas fa-eye"></i> View Certificate
+          </a>
+        </div>
+
+        <div class="cert-card" data-aos="zoom-in" data-aos-delay="600" id="cert-hackerrank">
+          <div class="cert-glow"></div>
+          <div class="cert-emoji">💻</div>
+          <h3>Python (Basic)</h3>
+          <p class="cert-issuer"> HackerRank</p>
+          <span class="cert-year-badge">2026</span>
+          <a href="javascript:void(0)" class="cert-view-btn" data-cert="hackerrank-python" id="cert-hackerrank-view">
+            <i class="fas fa-eye"></i> View Certificate
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ CONTACT ═══════════ -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <span class="tag">Say Hello</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <p class="contact-sub" data-aos="fade-up" data-aos-delay="100">
+        I'm open to exciting opportunities, collaborations, and new challenges.<br/>Let's build something amazing together!
+      </p>
+
+      <div class="contact-cards" data-aos="fade-up" data-aos-delay="200">
+        <a href="mailto:saiyaswanthkorrai@gmail.com" class="contact-card" id="ccard-email">
+          <div class="cc-icon purple"><i class="fas fa-envelope"></i></div>
+          <h3>Email</h3>
+          <p>saiyaswanthkorrai@gmail.com</p>
+          <span class="cc-arrow"><i class="fas fa-arrow-right"></i></span>
+        </a>
+        <!-- <a href="tel:+918179497545" class="contact-card" id="ccard-phone">
+          <div class="cc-icon blue"><i class="fas fa-phone"></i></div>
+          <h3>Phone</h3>
+          <p>+91 8179497545</p>
+          <span class="cc-arrow"><i class="fas fa-arrow-right"></i></span>
+        </a> -->
+        <a href="https://www.linkedin.com/in/saiyaswanthkorrai/" target="_blank" rel="noopener" class="contact-card" id="ccard-linkedin">
+          <div class="cc-icon cyan"><i class="fab fa-linkedin-in"></i></div>
+          <h3>LinkedIn</h3>
+          <p>Connect with me</p>
+          <span class="cc-arrow"><i class="fas fa-arrow-right"></i></span>
+        </a>
+        <a href="https://github.com/saiyaswanth-18" target="_blank" rel="noopener" class="contact-card" id="ccard-github">
+          <div class="cc-icon green"><i class="fab fa-github"></i></div>
+          <h3>GitHub</h3>
+          <p>View my repositories</p>
+          <span class="cc-arrow"><i class="fas fa-arrow-right"></i></span>
+        </a>
+        <a href="https://www.kaggle.com/saiyaswanthkorrai" target="_blank" rel="noopener" class="contact-card" id="ccard-kaggle">
+          <div class="cc-icon orange"><i class="fab fa-kaggle"></i></div>
+          <h3>Kaggle</h3>
+          <p>Work</p>
+          <span class="cc-arrow"><i class="fas fa-arrow-right"></i></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>SY<span class="logo-bracket">/&gt;</span>
+      </div>
+      <p class="footer-name">Designed & Built by <span class="gradient-text">Sai Yaswanth Korrai</span></p>
+      <p class="footer-copy">© 2025 · All Rights Reserved</p>
+      <div class="footer-socials">
+        <a href="mailto:saiyaswanthkorrai@gmail.com" id="footer-email" title="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://github.com/saiyaswanth-18" target="_blank" rel="noopener" id="footer-github" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/saiyaswanthkorrai/" target="_blank" rel="noopener" id="footer-linkedin" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.kaggle.com/saiyaswanthkorrai" target="_blank" rel="noopener" id="footer-kaggle" title="Kaggle"><i class="fab fa-kaggle"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cert Modal -->
+  <div id="cert-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <div id="modal-img-container">
+        <img id="cert-img" src="" alt="Certificate">
+      </div>
+    </div>
+  </div>
+
+  <!-- AOS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
